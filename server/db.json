@@ -1,0 +1,28 @@
+{
+  "student": [
+    {
+      "id": 1,
+      "name": "Long",
+      "age": 18,
+      "grade": "10A1"
+    },
+    {
+      "id": 2,
+      "name": "Duy",
+      "age": 18,
+      "grade": "10A1"
+    },
+    {
+      "id": 3,
+      "name": "Nhat",
+      "age": 18,
+      "grade": "10A1"
+    },
+    {
+      "name": "huy",
+      "age": 16,
+      "grade": "10A2",
+      "id": 4
+    }
+  ]
+}
